@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img height="256" src="https://lh5.googleusercontent.com/ruKyyXOb2fJdLk8j4JNAdJtlL13axCbDsC3ht591OmZL9bPIKKkLlm2j_0O3sBueQSjS78JaZtWVzkRQxuKUB1c=w1280" alt="Profile banner" />
+  <img width="100%" src="https://pbs.twimg.com/profile_banners/1530336996392316928/1793467588/1500x500" alt="AritakeLAB Profile Banner" />
 </div>
 
 <h1 align="center">Yuki Aritake | 有竹 祐樹</h1>
