@@ -1,65 +1,206 @@
-<div align="center">
-  <img height="256" src="https://lh5.googleusercontent.com/ruKyyXOb2fJdLk8j4JNAdJtlL13axCbDsC3ht591OmZL9bPIKKkLlm2j_0O3sBueQSjS78JaZtWVzkRQxuKUB1c=w1280"  />
-</div>
-
-###
 
 <div align="center">
-  <a href="http://discordapp.com/users/727798814345265243" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://www.youtube.com/@AritakeLAB" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&to=aritakelab@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-  <a href="https://x.com/AritakeLAB" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-  <a href="https://www.facebook.com/AritakeLAB" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a>
+  <img height="256" src="https://lh5.googleusercontent.com/ruKyyXOb2fJdLk8j4JNAdJtlL13axCbDsC3ht591OmZL9bPIKKkLlm2j_0O3sBueQSjS78JaZtWVzkRQxuKUB1c=w1280" alt="Profile banner" />
 </div>
 
-###
+<h1 align="center">Yuki Aritake | 有竹 祐樹</h1>
+
+<h3 align="center">XR Researcher & Game Producer</h3>
+
+<p align="center">
+  Master's Student in Media Science<br>
+  Tokyo University of Technology, Japan
+</p>
+
+<p align="center">
+  <b>Creating the experience of becoming a bird through VR and wind</b>
+  <br>
+  「鳥になる」体験をVRと風で創る
+</p>
+
+<!-- Website & Research Profiles -->
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=aritakelab.aritakelab&"  />
+
+  <a href="https://aritakelab.github.io/">
+    <img src="https://img.shields.io/badge/Website-0077CC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+
+  <a href="https://sites.google.com/view/yuki-aritake/home">
+    <img src="https://img.shields.io/badge/Portfolio-0077CC?style=for-the-badge&logo=googlesites&logoColor=white" alt="Portfolio" />
+  </a>
+
+  <a href="https://orcid.org/0009-0004-9907-0558">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
+
+  <a href="https://scholar.google.com/citations?user=FNjxO9kAAAAJ">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/yuki-aritake-7560b0365/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
+  </a>
+
 </div>
 
-###
+<!-- Contact & Social Media -->
 
-<h1 align="center">Game Developer & Ornithophile</h1>
+<div align="center">
 
-###
+  <a href="mailto:aritakelab@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 
-<h3 align="left">🛠</h3>
+  <a href="https://twitter.com/aritake4ya">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
 
-###
+  <a href="https://www.instagram.com/yuki_aritake/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+
+  <a href="https://discord.com/users/727798814345265243">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+
+  <a href="https://www.facebook.com/Aritake4ya">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+
+  <a href="https://www.youtube.com/@AritakeLAB">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+
+  <a href="https://www.tiktok.com/@yuki_aritake">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+
+  <a href="https://www.threads.com/@yuki_aritake">
+    <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
+  </a>
+
+  <a href="https://bsky.app/profile/aritakelab.bsky.social">
+    <img src="https://img.shields.io/badge/Bluesky-0085FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
+  </a>
+
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=aritakelab.aritakelab" alt="Profile visitors" />
+</div>
+
+---
+
+## 🐦 About Me
+
+I'm an XR researcher, game producer, and ornithophile based in Japan.
+
+My research and creative work explore how humans can experience the world as birds through virtual reality, wind haptics, and embodied interaction.
+
+I work at the intersection of academic research, game development, and physical interface design, creating interactive experiences that extend human perception and embodiment.
+
+## 🔬 Research & Development Interests
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" height="40" alt="inkscape logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/processing/processing-original.svg" height="40" alt="processing logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="unrealengine logo"  />
+  <img src="https://img.shields.io/badge/Human--Computer_Interaction-0077CC?style=flat-square" alt="HCI" />
+  <img src="https://img.shields.io/badge/Extended_Reality-0077CC?style=flat-square" alt="XR" />
+  <img src="https://img.shields.io/badge/Wind_Haptics-0077CC?style=flat-square" alt="Wind Haptics" />
+  <img src="https://img.shields.io/badge/Avian_Embodiment-0077CC?style=flat-square" alt="Avian Embodiment" />
+  <img src="https://img.shields.io/badge/Game_Development-0077CC?style=flat-square" alt="Game Development" />
 </div>
 
-###
+## 🚀 Selected Projects
 
-<h3 align="left">🐦</h3>
+### GLIDE
 
-###
+**Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow**
+
+A multi-channel wind haptic interface that physically separates self-motion-induced airflow from environmental airflow to support spatial perception and navigation in VR.
+
+- Research / HCI / XR / Wind Haptics
+- SIGGRAPH Asia 2026 — Emerging Technologies
+
+### Hayatsubasa | ハヤツバサ
+
+**Flap, Dive, Become a Bird!**
+
+An embodied VR bird flight game that combines physical flapping gestures, air resistance, and wind feedback to create the experience of flying as a bird.
+
+- VR Game / Physical Interface / Game Production
+- Tokyo Game Show 2025
+- Game Creators Koshien 2025 — Multiple Awards
+- Game Pit Tokyo 2026 — Grand Prize
+
+### TORIMA HEADBANG
+
+**VR Headbanging Rhythm Action Game**
+
+A VR rhythm action game that combines headbanging, birds, and skateboarding into a physically expressive gaming experience.
+
+- VR Game / Rhythm Action / Game Production
+- BitSummit PUNCH Game Jam 2026 — Student GameJam Award
+- Tokyo Game Show 2026
+
+More information about my research and projects is available on my [portfolio website](https://sites.google.com/view/yuki-aritake/home).
+
+## 🛠 Tools & Technologies
+
+### Game Engines & XR
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="Unreal Engine" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="Unity" />
+</div>
+
+### Programming & Physical Computing
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="Arduino" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/processing/processing-original.svg" height="40" alt="Processing" />
+</div>
+
+### Design & Creative Tools
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="Blender" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" height="40" alt="Inkscape" />
+</div>
+
+## 📫 Contact
+
+- **Website:** [aritakelab.github.io](https://aritakelab.github.io/)
+- **Email:** aritakelab@gmail.com
+- **X:** [@aritake4ya](https://twitter.com/aritake4ya)
+- **Instagram:** [yuki_aritake](https://www.instagram.com/yuki_aritake/)
+- **Discord:** aritakelab
+- **ORCID:** [0009-0004-9907-0558](https://orcid.org/0009-0004-9907-0558)
+
+I'm interested in research collaborations, game development, and conversations about birds, XR, and interactive technologies.
+
+---
+
+<h3 align="center">How far can we go in becoming birds?</h3>
+
+<p align="center">
+  人間はどこまで鳥になれるのか？
+</p>
 
 <div align="center">
-  <img src="https://pbs.twimg.com/media/GNwFSD-aYAAg2qS?format=jpg&name=large"  />
+  <img src="https://pbs.twimg.com/media/GNwFSD-aYAAg2qS?format=jpg&name=large" alt="Bird illustration" />
 </div>
 
-###
+<br>
+
+<p align="center">
+  © 2026 Yuki Aritake
+</p>
