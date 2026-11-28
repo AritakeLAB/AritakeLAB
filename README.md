@@ -18,72 +18,76 @@
   「鳥になる」体験をVRと風で創る
 </p>
 
-<!-- Website & Research Profiles -->
+<!-- ==========================================
+     WEBSITE & RESEARCH PROFILES
+     ========================================== -->
 
 <div align="center">
-
   <a href="https://aritakelab.github.io/">
     <img src="https://img.shields.io/badge/Website-0077CC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-
   <a href="https://sites.google.com/view/yuki-aritake/home">
     <img src="https://img.shields.io/badge/Portfolio-0077CC?style=for-the-badge&logo=googlesites&logoColor=white" alt="Portfolio" />
   </a>
-
   <a href="https://orcid.org/0009-0004-9907-0558">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
-
   <a href="https://scholar.google.com/citations?user=FNjxO9kAAAAJ">
     <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
   </a>
-
   <a href="https://www.linkedin.com/in/yuki-aritake-7560b0365/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
   </a>
-
 </div>
 
-<!-- Contact & Social Media -->
+<!-- ==========================================
+     GAMES & CREATIVE
+     ========================================== -->
 
 <div align="center">
+  <a href="https://aritakelab.itch.io/">
+    <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" />
+  </a>
+  <a href="https://steamcommunity.com/profiles/76561199107303164/">
+    <img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" />
+  </a>
+  <a href="https://note.com/aritakelab">
+    <img src="https://img.shields.io/badge/note-222222?style=for-the-badge&logoColor=white" alt="note" />
+  </a>
+</div>
 
+<!-- ==========================================
+     CONTACT & SOCIAL MEDIA
+     ========================================== -->
+
+<div align="center">
   <a href="mailto:aritakelab@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-
   <a href="https://twitter.com/aritake4ya">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-
   <a href="https://www.instagram.com/yuki_aritake/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-
   <a href="https://discord.com/users/727798814345265243">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-
   <a href="https://www.facebook.com/Aritake4ya">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-
   <a href="https://www.youtube.com/@AritakeLAB">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-
   <a href="https://www.tiktok.com/@yuki_aritake">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
   </a>
-
   <a href="https://www.threads.com/@yuki_aritake">
     <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
   </a>
-
   <a href="https://bsky.app/profile/aritakelab.bsky.social">
     <img src="https://img.shields.io/badge/Bluesky-0085FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
   </a>
-
 </div>
 
 <br>
@@ -146,6 +150,14 @@ A VR rhythm action game that combines headbanging, birds, and skateboarding into
 
 More information about my research and projects is available on my [portfolio website](https://sites.google.com/view/yuki-aritake/home).
 
+## 🎮 Games & Creative Platforms
+
+| Platform | Profile |
+| :--- | :--- |
+| itch.io | [AritakeLAB](https://aritakelab.itch.io/) |
+| Steam | [AritakeLAB](https://steamcommunity.com/profiles/76561199107303164/) |
+| note | [Yuki Aritake / 有竹 祐樹](https://note.com/aritakelab) |
+
 ## 🛠 Tools & Technologies
 
 ### Game Engines & XR
@@ -179,10 +191,10 @@ More information about my research and projects is available on my [portfolio we
 ## 📫 Contact
 
 - **Website:** [aritakelab.github.io](https://aritakelab.github.io/)
-- **Email:** aritakelab@gmail.com
+- **Email:** [aritakelab@gmail.com](mailto:aritakelab@gmail.com)
 - **X:** [@aritake4ya](https://twitter.com/aritake4ya)
 - **Instagram:** [yuki_aritake](https://www.instagram.com/yuki_aritake/)
-- **Discord:** aritakelab
+- **Discord:** [aritakelab](https://discord.com/users/727798814345265243)
 - **ORCID:** [0009-0004-9907-0558](https://orcid.org/0009-0004-9907-0558)
 
 I'm interested in research collaborations, game development, and conversations about birds, XR, and interactive technologies.
